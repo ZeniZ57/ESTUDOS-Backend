@@ -25,7 +25,7 @@
  (13, 'Em sua luz, veremos luz', 'Salmo 36:9'),
  (14, 'Entregue suas obras ao senhor, e seus planos serão bem sucedidos', 'Provérbios 16:3');
  
- select * from frases;
+select * from frases;
  
  
  
