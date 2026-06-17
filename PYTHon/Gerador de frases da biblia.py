@@ -19,5 +19,3 @@ print(f"\n Frase da Biblia: {frase_aleatoria} | {referencia}")
 cursor.close()
 conexao.close()
 
-
-
